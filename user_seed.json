@@ -1,0 +1,32 @@
+[
+  {
+    "user_fname": "Maraiah",
+    "user_mi": "A",
+    "user_lname": "Chim",
+    "user_email": "561she@gmail.com",
+    "user_designation": "Barangay Captain",
+    "user_role": "admin",
+    "user_verified": true,
+    "user_pic": "https://firebasestorage.googleapis.com/v0/b/barili-360.firebasestorage.app/o/users%2Fuser1.jpg?alt=media&token=c92bdc18-f91a-4dca-a806-42f4a4bbd6b4"
+  },
+  {
+    "user_fname": "John",
+    "user_mi": "D",
+    "user_lname": "Doe",
+    "user_email": "johndoe@example.com",
+    "user_designation": "Barangay Councilor",
+    "user_role": "staff",
+    "user_verified": true,
+    "user_pic": "https://firebasestorage.googleapis.com/v0/b/barili-360.firebasestorage.app/o/users%2Fuser2.jpg?alt=media&token=placeholder"
+  },
+  {
+    "user_fname": "Jane",
+    "user_mi": "M",
+    "user_lname": "Smith",
+    "user_email": "janesmith@example.com",
+    "user_designation": "Resident",
+    "user_role": "user",
+    "user_verified": false,
+    "user_pic": "https://firebasestorage.googleapis.com/v0/b/barili-360.firebasestorage.app/o/users%2Fuser3.jpg?alt=media&token=placeholder"
+  }
+]
